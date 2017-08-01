@@ -14,8 +14,25 @@
   * `xp` The experience earned with the badge
 * `counts` The counter object for the user; returns a dictionary
   * `badges`
-  * ``
-  * ``
-  * ``
-  * ``
-  * ``
+  * `games`
+  * `screenshots`
+  * `videos`
+  * `workshopitems`
+  * `reviews`
+  * `guides`
+  * `artwork`
+  * `groups`
+  * `friends`
+* `badges` The earned badges of the user; returns an array of badge objects
+* `games` The purchased games of the user; returns a dictionary of appids of game objects
+* `wishlist` The wish-listed items of the user; returns dictionary of appids
+## Method
+* `getPersona` *See above*
+* `getName` *See above*
+* `getStatus` *See above*
+* `getLevel` *See above*
+* `getFavBadge` *See above*
+* `getCounts` *See above*
+* `getBadges` *See above*
+* `getGames` *See above*
+* `getWishlist` *See above*
