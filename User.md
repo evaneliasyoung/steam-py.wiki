@@ -1,4 +1,3 @@
-# The User Object
 ## Properties
 * `url` The URL of the user's profile
 * `persona` The display-name of the user
