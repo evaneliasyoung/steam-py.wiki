@@ -1,7 +1,9 @@
 ## Properties
 * `url` The URL of the user's profile
+* `private` Whether or not the user's profile is private
 * `persona` The display-name of the user
 * `name` The real name of the user
+* `avatar` The URL of the user's avatar (profile picture)
 * `status` The status of the user; returns a dictionary
   * `main` online, offline, in-game, etc.
   * `game` if in-game, the game
@@ -25,9 +27,11 @@
 * `badges` The earned badges of the user; returns an array of badge objects
 * `games` The purchased games of the user; returns a dictionary of appids of game objects
 * `wishlist` The wish-listed items of the user; returns dictionary of appids
-## Method
+## Methods
+* `getPrivate` *See above*
 * `getPersona` *See above*
 * `getName` *See above*
+* `getAvatar` *See above*
 * `getStatus` *See above*
 * `getLevel` *See above*
 * `getFavBadge` *See above*
